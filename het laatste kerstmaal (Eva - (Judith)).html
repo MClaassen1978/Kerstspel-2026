@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171719">
+<title>Het Laatste Kerstmaal — digitaal detectivespel</title>
+<style>
+:root{--bg:#111214;--panel:#1b1d21;--panel2:#24272c;--gold:#d7b477;--cream:#f2eadc;--muted:#b8b0a4;--red:#a94c46;--line:#393b40}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#29231d 0,#111214 58%);color:var(--cream);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:26px 18px 18px;text-align:center;border-bottom:1px solid var(--line)}.eyebrow{letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-size:.72rem;font-weight:700}
+h1{font-family:Georgia,serif;font-size:clamp(2rem,7vw,3.7rem);line-height:1.04;margin:10px 0;color:#f5e8d2}header p{max-width:680px;margin:12px auto;color:var(--muted)}
+main{max-width:850px;margin:0 auto;padding:20px 15px 70px}.card{background:linear-gradient(145deg,#202226,#191a1d);border:1px solid var(--line);border-radius:16px;padding:20px;margin:15px 0;box-shadow:0 12px 30px #0003}
+h2,h3{font-family:Georgia,serif;color:var(--gold);margin:0 0 12px}h2{font-size:1.55rem}h3{font-size:1.2rem}
+p{margin:8px 0}.muted{color:var(--muted)}.small{font-size:.88rem;color:var(--muted)}
+button,select,input{font:inherit}button{border:1px solid #8e754e;background:#80633b;color:#fff8ec;padding:11px 15px;border-radius:10px;cursor:pointer;font-weight:650;margin:5px 5px 5px 0}button.secondary{background:#292c31;border-color:#555a61}button.danger{background:#693b39;border-color:#9c5c55}button:disabled{opacity:.45;cursor:not-allowed}
+select,input{background:#111316;color:var(--cream);border:1px solid #555a61;padding:11px;border-radius:9px;width:100%;margin:5px 0 12px}
+label{display:block;color:var(--muted);font-size:.9rem;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}.pill{display:inline-block;border:1px solid #766344;color:var(--gold);border-radius:99px;padding:3px 9px;font-size:.75rem;margin:3px 4px 3px 0}
+.notice{border-left:3px solid var(--gold);padding:10px 13px;background:#28251f;border-radius:5px;margin:12px 0}.secret{border-left:3px solid var(--red);background:#2a2020;padding:13px;border-radius:7px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.tabs button{flex:1;min-width:110px}.hidden{display:none!important}.evidence{background:#eee5d6;color:#28231d;padding:17px;border-radius:9px;font-family:Georgia,serif;margin:12px 0}.evidence b{color:#7a342e}
+hr{border:0;border-top:1px solid var(--line);margin:18px 0}.role-title{font-size:1.35rem}.footer{text-align:center;color:#8f8a82;font-size:.8rem;margin-top:28px}
+.vote label{display:flex;align-items:center;gap:8px;color:var(--cream);padding:7px 0}.vote input{width:auto;margin:0}
+#toast{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:#eee5d6;color:#171719;padding:10px 16px;border-radius:10px;display:none;z-index:5}
+@media(min-width:650px){main{padding-top:28px}.card{padding:24px}}
+</style>
+</head>
+<body>
+<header>
+<div class="eyebrow">Een interactieve kerstthriller · 10 spelers · 16+</div>
+<h1>Het Laatste<br>Kerstmaal</h1>
+<p>Tien gasten. Eén familiegeheim. Een anonieme afperser. En een kerstavond waarop niemand elkaar nog vertrouwt.</p>
+<span class="pill">120–150 minuten</span><span class="pill">Nederlands</span><span class="pill">Android & iPhone</span>
+</header>
+<main>
+<section class="card" id="intro">
+<h2>Welkom in Villa Winterberg</h2>
+<p>Het is 24 december. Tien gasten zijn uitgenodigd voor het jaarlijkse kerstdiner van de familie Winterberg. Gastheer Alexander heeft aangekondigd dat hij om 22.00 uur een familiegeheim zal onthullen.</p>
+<p>Maar Alexander is verdwenen. Zijn telefoon ligt op tafel. In zijn werkkamer ligt een halfverbrande brief. Kort daarna ontvangt iedereen een dreigend bericht: er is geld verdwenen en iemand probeert de waarheid te verbergen.</p>
+<div class="notice"><b>Jullie opdracht:</b> achterhaal wie de chantage heeft georganiseerd, wie verantwoordelijk is voor de verdwenen €18.000 en welk bewijs de fraude kan aantonen.</div>
+<p class="small">Dit verhaal bevat chantage, financiële fraude en misleiding, maar geen expliciet geweld. De personages zijn fictief.</p>
+<h3>Zo werkt het</h3>
+<ul><li>Iedere speler kiest hieronder zijn/haar eigen personage en leest het dossier privé.</li><li>Deel je scherm niet wanneer je je geheime dossier bekijkt.</li><li>Speel de rondes samen. Eén speler kan de volgende ronde openen en de tekst hardop voorlezen.</li><li>Bewijsstukken zijn voor iedereen zichtbaar. Geheimen blijven privé, tenzij je besluit ze te onthullen.</li></ul>
+<div class="notice"><b>Belangrijk over privacy:</b> dit is een zelfstandig spelbestand zonder accounts of server. De rolkeuze is bedoeld om dossiers uit het zicht te houden, niet als beveiligde kluis. Deel het bestand met de spelers en spreek af dat iedereen alleen zijn eigen dossier opent.</div>
+</section>
+
+<section class="card" id="rolePicker">
+<h2>1. Kies je personage</h2>
+<p class="muted">Iedere speler opent deze pagina op zijn/haar telefoon en kiest uitsluitend de eigen rol.</p>
+<label for="roleSelect">Jouw personage</label>
+<select id="roleSelect"><option value="">— Kies je personage —</option></select>
+<button onclick="showRole()">Open mijn geheime dossier</button>
+<div id="roleView" class="hidden"></div>
+</section>
+
+<section class="card">
+<h2>2. Spelverloop</h2>
+<p>Speel de rondes in volgorde. Een andere speler mag telkens de volgende ronde openen en de aanwijzingen voorlezen.</p>
+<div class="grid">
+<div><span class="pill">Ronde 1 · 15–40 min</span><h3>De eerste onthulling</h3><p class="small">De anonieme brief, agenda en eerste verdenkingen.</p></div>
+<div><span class="pill">Ronde 2 · 40–70 min</span><h3>De administratie</h3><p class="small">De verdachte factuur en e-mail van Robert.</p></div>
+<div><span class="pill">Ronde 3 · 70–100 min</span><h3>De chantage</h3><p class="small">Dreigbericht, notitie en digitale back-up.</p></div>
+<div><span class="pill">Ronde 4 · 100–120 min</span><h3>De reconstructie</h3><p class="small">Getuigenverklaring, factuur en eindstemming.</p></div>
+</div>
+<div id="roundContent" class="notice">Kies een ronde om de aanwijzingen te openen.</div>
+</section>
+
+<div class="footer">Het Laatste Kerstmaal · Fictief detectivespel voor privégebruik</div>
+</main>
+<div id="toast"></div>
+<script>
+const roles=[
+["Eva de Vries","De journaliste","Je onderzoekt de stichting. Iemand heeft je anoniem documenten toegestuurd.<br><br><b>Jouw geheim:</b> je hebt contact gehad met een voormalige medewerker die beweert dat er geld is weggesluisd.<br><b>Jouw doel:</b> achterhaal de bron van de documenten en ontdek wie de stichting heeft misbruikt. Bescherm je bron."],
+
+];
+const names=roles.map(r=>r[0]);
+const roleSelect=document.getElementById('roleSelect'), suspect=document.getElementById('suspect'), money=document.getElementById('money');
+roles.forEach((r,i)=>{let o=document.createElement('option');o.value=i;o.textContent=r[0]+' — '+r[1];roleSelect.appendChild(o)});
+names.forEach(n=>[suspect,money].forEach(s=>{let o=document.createElement('option');o.textContent=n;o.value=n;s.appendChild(o)}));
+function showRole(){
+  const i=roleSelect.value;
+  if(i===""){toast("Kies eerst je personage.");return;}
+  const r=roles[Number(i)], v=document.getElementById('roleView');
+  v.replaceChildren();
+  const dossier=document.createElement('div'); dossier.className='secret';
+  dossier.innerHTML='<span class="pill">Persoonlijk dossier · geheim</span><h3 class="role-title"></h3><p class="muted"></p><div class="role-copy"></div>';
+  dossier.querySelector('h3').textContent=r[0];
+  dossier.querySelector('.muted').textContent=r[1];
+  dossier.querySelector('.role-copy').innerHTML=r[2];
+  const hide=document.createElement('button'); hide.className='secondary'; hide.textContent='Verberg mijn dossier';
+  hide.addEventListener('click',()=>{v.classList.add('hidden');roleSelect.value='';});
+  v.append(dossier,hide); v.classList.remove('hidden');
+  v.scrollIntoView({behavior:'smooth',block:'center'});
+}
+function openRound(n){let r=rounds[n];document.getElementById('roundContent').innerHTML='<h3>'+r.title+'</h3>'+r.body;document.getElementById('roundContent').scrollIntoView({behavior:'smooth',block:'center'})}
+function saveVote(){let a=suspect.value,b=money.value,c=document.getElementById('motive').value;if(!a||!b||!c){toast("Vul alle drie de antwoorden in.");return}localStorage.setItem('kerstmaal_vote',JSON.stringify({a,b,c}));document.getElementById('voteStatus').textContent="Je stem is op dit toestel bewaard. Maak je keuze pas bekend wanneer iedereen klaar is."}
+function reveal(){if(!confirm("Heeft iedereen gestemd? De ontknoping bevat de oplossing."))return;document.getElementById('revealContent').classList.remove('hidden');document.getElementById('revealContent').scrollIntoView({behavior:'smooth',block:'center'})}
+function toast(t){let x=document.getElementById('toast');x.textContent=t;x.style.display='block';setTimeout(()=>x.style.display='none',2300)}
+</script>
+</body></html>
